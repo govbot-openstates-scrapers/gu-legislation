@@ -332,5 +332,17 @@
     ],
     "failure_type": "S6_VALIDATION",
     "error_summary": "    report = do_update(args, other, juris) "
+  },
+  "2026-11-27": {
+    "warning_count": 3,
+    "error_count": 3,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "20:09:41 WARNING openstates: no session provided, using active sessions: {'38th'}",
+      "20:10:05 WARNING openstates: no session provided, using active sessions: {'38th'}",
+      "20:10:29 WARNING openstates: no session provided, using active sessions: {'38th'}"
+    ],
+    "failure_type": "S1_OUT_OF_SESSION",
+    "error_summary": "    report = do_update(args, other, juris) "
   }
 }
