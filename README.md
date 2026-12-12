@@ -1,3 +1,3 @@
-# 🏛️ Guam Open States Scraper
+# 🏛️ Guam (38th) Open States Scraper
 
 Runs the official openstates docker container to scrape data for legislation and push on a nightly basis.
